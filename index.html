@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Singularity Tracker</title>
+<meta name="description" content="Does the shrinking wait between big leaps really reach zero? A test on AI-progress data, with the omega point (the arrival of ASI) as a weekly fitted estimate, not a forecast.">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Singularity Tracker">
+<meta property="og:description" content="Does the shrinking wait between big leaps really reach zero? A test on AI-progress data, with the omega point (the arrival of ASI) as a weekly fitted estimate, not a forecast.">
+<meta property="og:image" content="https://singularity.joseqc.com/share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The omega point card: a fitted estimate, not a forecast, with its 50% range (provisional, in-sample), updated weekly." data-awaiting-skeptic="true">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://singularity.joseqc.com/share.png">
+<meta name="twitter:image:alt" content="The omega point card: a fitted estimate, not a forecast, with its 50% range (provisional, in-sample), updated weekly." data-awaiting-skeptic="true">
+<link rel="preload" href="vendor/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="./">Singularity Tracker</a>
+    <nav class="site-nav" aria-label="Pages"><a href="explore.html">Explore</a><a href="learn.html">Learn</a></nav>
+  </div>
+</header>
+
+<main id="main" class="wrap home">
+  <section class="hm-hero" id="hm-hero" aria-labelledby="hm-q" data-state="loading">
+    <h1 id="hm-q">When could AI reach the singularity?</h1>
+    <p class="hm-date" id="hm-date" aria-live="polite"></p>
+    <p class="hm-range" id="hm-range"></p>
+    <p class="hm-what">The singularity is the arrival of AI far smarter than people. If the wait between big leaps keeps
+      shrinking the way it has, this is the day it would hit zero. <b>It is an estimate, not a forecast.</b>
+      <a href="learn.html">How it works</a></p>
+    <noscript><p class="pending">The date and charts need JavaScript. The data are in <code>data/main_chart.json</code>.</p></noscript>
+  </section>
+
+  <section class="hm-fig" id="hm-wait" aria-labelledby="hm-wait-t">
+    <div class="hm-head">
+      <h2 id="hm-wait-t">The wait for the next big leap</h2>
+      <div class="seg" role="group" aria-label="Time shown" id="hm-view">
+        <button type="button" data-view="ai" aria-pressed="true">AI era</button>
+        <button type="button" data-view="all" aria-pressed="false">All of history</button>
+      </div>
+    </div>
+    <p class="hm-key" id="hm-wait-key"></p>
+    <div class="hm-plot" id="hm-wait-plot"></div>
+  </section>
+
+  <section class="hm-fig" id="hm-watch" aria-labelledby="hm-watch-t">
+    <h2 id="hm-watch-t">Dates to watch</h2>
+    <p class="hm-key">McKenna&rsquo;s timewave is a formula, not data. He ended it in 2012; set to end on the date above, it
+      dips on these days. He read a dip as a burst of new things. <b>We don&rsquo;t say
+      what will happen, or that anything will.</b> A date is locked once listed, so you can check it afterwards.</p>
+    <ol class="watch" id="hm-watch-list"></ol>
+    <p class="hm-last" id="hm-watch-last" hidden></p>
+    <p class="hm-more"><a href="explore.html#mc-mck">See the whole wave</a></p>
+  </section>
+
+  <section class="hm-fig" id="hm-latest" aria-labelledby="hm-latest-t">
+    <h2 id="hm-latest-t">What mattered lately</h2>
+    <ol class="news"><li><time datetime="2026-12-31">Dec 31</time><a href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener">Grok 5</a><span>New model · xAI</span></li><li><time datetime="2026-12-24">Dec 24</time><a href="https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl" target="_blank" rel="noopener">The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy…</a><span>Event · CNN</span></li><li><time datetime="2026-12-22">Dec 22</time><a href="https://platform.kimi.ai/docs/platform-changelog" target="_blank" rel="noopener">Kimi K3.2 Flash</a><span>New model · Moonshot</span></li><li><time datetime="2026-12-21">Dec 21</time><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Claude Opus 5.6</a><span>New model · Anthropic</span></li><li><time datetime="2026-12-21">Dec 21</time><a href="https://openai.com/index/voyager" target="_blank" rel="noopener">GPT-Ada</a><span>New model · OpenAI</span></li></ol>
+    <p class="hm-more"><a href="explore.html#latest">See all</a></p>
+  </section>
+
+  <section class="hm-fig" id="hm-moved" aria-labelledby="hm-moved-t">
+    <h2 id="hm-moved-t">How the date has moved</h2>
+    <p class="hm-key" id="hm-moved-key"></p>
+    <div class="hm-plot" id="hm-moved-plot"></div>
+  </section>
+
+  <nav class="hm-next" aria-label="More">
+    <a href="explore.html"><b>Explore</b> every chart: McKenna&rsquo;s timewave, AI releases, research, security</a>
+    <a href="learn.html"><b>Learn</b> how the date is worked out, and why to doubt it</a>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="foot-links"><a href="learn.html">Learn more</a> &middot; <a href="learn.html#sources">Sources</a></p>
+    <p class="foot-credit">Data: Epoch AI (CC BY 4.0) &middot; CVE Program &middot; arXiv &middot; Kurzweil 2005 &middot; McKenna/Meyer timewave &middot; original chart by <a href="https://x.com/geogristle/status/2105113398774211025">@geogristle</a></p>
+    <p class="foot-credit foot-own">Built on my own time. Not affiliated with or endorsed by my employer.</p>
+  </div>
+</footer>
+<script src="omega.js"></script>
+<script src="home.js"></script>
+</body>
+</html>

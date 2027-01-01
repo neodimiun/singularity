@@ -1,0 +1,23 @@
+/* Explore: the list of charts on the left (one menu on phones), one chart at a time on the right. */
+.xp { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 0 48px; align-items: start; padding-top: 24px; }
+.xp-nav { position: sticky; top: 16px; }
+.xp-nav h2 { margin: 20px 0 2px; font: 500 12px/1.4 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.xp-nav h2:first-child { margin-top: 0; }
+.xp-nav a { display: block; padding: 5px 0; font: 500 15px/1.35 var(--display); color: var(--ink-2); text-decoration: none; }
+.xp-nav a:hover { color: var(--ink); }
+.xp-nav a[aria-current] { color: var(--accent); }
+.xp-pick { display: none; }
+.xp-off { display: none !important; }
+.xp-main { min-width: 0; min-height: 70vh; }
+.xp-one + .xp-main .mc-panel { margin-top: 0; }
+.xp-one + .xp-main .panel { margin-bottom: 8px; }
+.xp-one + .xp-main .mc-deep { margin-top: 14px; }
+.xp h3 { font-size: clamp(22px, 2.6vw, 28px); line-height: 1.25; }
+@media (max-width: 900px) {
+  .xp { grid-template-columns: minmax(0, 1fr); padding-top: 4px; }
+  .xp-nav { position: static; margin-bottom: 20px; }
+  .xp-nav:not(.xp-menu) { columns: 2; }
+  .xp-menu h2, .xp-menu a { display: none; }
+  .xp-pick { display: block; width: 100%; min-height: 48px; padding: 0 12px; border: 1px solid var(--border-strong); border-radius: 4px; background: var(--surface); color: var(--ink); font: 500 16px/1.2 var(--display); }
+}
+.xp-one + .xp-main :is(section, article, #full-chart) { scroll-margin-top: 400px; }
